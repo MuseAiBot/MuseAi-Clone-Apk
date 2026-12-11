@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use MuseAi-Clone-Apk, please cite it as below."
+type: software
+title: MuseAi-Clone-Apk
+version: 0.1.0
+date-released: 2026-12-11
+abstract: "App-first Muse Number Two delivery This archive is organized around the Android APK product described in the supplied specification. The primary project is dual-muse-apk/. The Android app opens the live Muse website at https://muse.ai/ inside its WebView and includes the native wrapper, referral assets, favicon, CSS/JavaScript, promotional images, "
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/MuseAi-Clone-Apk"
+url: "https://museaibot.github.io/MuseAi-Clone-Apk/"
+license: MIT
+keywords:
+  - android
+  - android-app
+  - apk
+  - fedpromptly
+  - html
+  - mobile
+  - muse-ai
+  - museai
