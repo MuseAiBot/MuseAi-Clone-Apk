@@ -2,7 +2,7 @@
 
 # MuseAi-Clone-Apk
 
-![MuseAi-Clone-Apk](assets/hero.svg)
+
 > App-first Muse Number Two delivery This archive is organized around the Android APK product described in the supplied specification. The primary project is dual-muse-apk/. The Android app opens the live Muse website at https://muse.ai/ inside its WebView and includes the native wrapper, referral assets, favicon, CSS/JavaScript, promotional images,
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
